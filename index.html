@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>권수영 | 데이터사이언스학과</title>
+<meta name="description" content="데이터사이언스를 공부하는 권수영의 자기소개 페이지입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* ===== 기본 설정: 색을 바꾸려면 여기만 고치면 됩니다 ===== */
+:root {
+  --orange: #f97316;
+  --orange-text: #c2410c;
+  --orange-soft: #fff3ea;
+  --ink: #1f1a17;
+  --sub: #5f5650;
+  --line: #ece5df;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+/* ===== 상단 메뉴 ===== */
+header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--line); z-index: 10; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
+.logo { font-weight: 800; font-size: 18px; text-decoration: none; white-space: nowrap; }
+nav { display: flex; gap: 4px; }
+nav a { text-decoration: none; font-size: 15px; font-weight: 500; color: var(--sub); padding: 10px 12px; white-space: nowrap; }
+nav a:hover { color: var(--orange-text); }
+
+/* ===== 소개 ===== */
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding-top: 88px; padding-bottom: 88px; }
+.hero h1 { font-size: clamp(36px, 5.4vw, 58px); line-height: 1.22; letter-spacing: -0.03em; font-weight: 800; }
+.hero h1 span { color: var(--orange-text); }
+.dept { font-weight: 600; margin-top: 18px; }
+.lead { color: var(--sub); font-size: 18px; margin-top: 8px; max-width: 30em; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn { display: inline-block; text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 10px; border: 1.5px solid var(--orange); }
+.btn.main { background: var(--orange); }
+.btn.main:hover { background: #fb8a3c; }
+.btn.line:hover { background: var(--orange-soft); }
+.plot { width: 100%; height: auto; display: block; }
+
+/* ===== 공통 섹션 ===== */
+section { padding: 80px 0; }
+section.hero { padding: 0; }
+h2 { font-size: 32px; letter-spacing: -0.02em; line-height: 1.3; margin-bottom: 28px; }
+.tint { background: var(--orange-soft); }
+.cards { display: grid; gap: 20px; }
+.three { grid-template-columns: repeat(3, 1fr); }
+.two { grid-template-columns: repeat(2, 1fr); }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+.card h3 { font-size: 21px; line-height: 1.4; margin-bottom: 8px; }
+.card p { color: var(--sub); }
+
+/* ===== 프로젝트 ===== */
+.project { border-top: 5px solid var(--orange); }
+.kind { color: var(--orange-text) !important; font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+.project ul { list-style: none; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.project li { padding-left: 18px; position: relative; }
+.project li + li { margin-top: 6px; }
+.project li::before { content: ""; position: absolute; left: 0; top: .65em; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
+
+/* ===== 연락 ===== */
+.contact p { color: var(--sub); margin-bottom: 24px; }
+.contact h2 { margin-bottom: 8px; }
+footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--sub); font-size: 14px; }
+
+/* ===== 모바일 화면 ===== */
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: 1fr; gap: 36px; padding-top: 52px; padding-bottom: 52px; }
+  .three, .two { grid-template-columns: 1fr; }
+  section { padding: 56px 0; }
+  h2 { font-size: 27px; }
+  html { scroll-padding-top: 112px; }
+  header .wrap { flex-direction: column; align-items: flex-start; gap: 0; padding-top: 12px; padding-bottom: 4px; }
+  nav { margin-left: -10px; }
+  nav a { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#home">권수영</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#home">소개</a>
+      <a href="#interests">관심 분야</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#contact">연락</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <h1>안녕하세요,<br><span>권수영</span>입니다.</h1>
+        <p class="dept">데이터사이언스학과</p>
+        <p class="lead">대학생 팀플을 돕는 AI 에이전트와 취향에 맞는 웹툰을 찾아주는 추천 시스템을 만들었습니다.</p>
+        <div class="buttons">
+          <a class="btn main" href="#projects">프로젝트 보기</a>
+          <a class="btn line" href="https://github.com/suzerrro" target="_blank" rel="noopener">GitHub 방문</a>
+        </div>
+      </div>
+      <!-- 장식 그림: 흩어진 데이터에서 비슷한 점을 찾는 모습 -->
+      <svg class="plot" viewBox="0 0 420 340" aria-hidden="true">
+        <path d="M30 14V310H408" fill="none" stroke="#d9cfc7" stroke-width="2"/>
+        <g fill="#d9cfc7">
+          <circle cx="74" cy="262" r="7"/><circle cx="104" cy="222" r="7"/><circle cx="66" cy="196" r="7"/>
+          <circle cx="132" cy="272" r="7"/><circle cx="154" cy="232" r="7"/><circle cx="92" cy="128" r="7"/>
+          <circle cx="138" cy="72" r="7"/><circle cx="70" cy="56" r="7"/><circle cx="218" cy="280" r="7"/>
+          <circle cx="286" cy="266" r="7"/><circle cx="346" cy="284" r="7"/><circle cx="378" cy="236" r="7"/>
+          <circle cx="196" cy="42" r="7"/><circle cx="384" cy="44" r="7"/>
+        </g>
+        <circle cx="274" cy="138" r="82" fill="#fff3ea" stroke="#f97316" stroke-width="2" stroke-dasharray="6 7"/>
+        <g stroke="#f97316" stroke-width="2">
+          <path d="M274 138L228 112M274 138L304 84M274 138L328 150M274 138L254 192M274 138L306 190"/>
+        </g>
+        <g fill="#f97316">
+          <circle cx="228" cy="112" r="9"/><circle cx="304" cy="84" r="9"/><circle cx="328" cy="150" r="9"/>
+          <circle cx="254" cy="192" r="9"/><circle cx="306" cy="190" r="9"/>
+        </g>
+        <circle cx="274" cy="138" r="15" fill="#1f1a17"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="tint" id="interests">
+    <div class="wrap">
+      <h2>관심 분야</h2>
+      <div class="cards three">
+        <article class="card">
+          <h3>AI 에이전트</h3>
+          <p>사람이 하던 관리와 정리를 대신 맡아 주는 AI에 관심이 있습니다.</p>
+        </article>
+        <article class="card">
+          <h3>추천 시스템</h3>
+          <p>머신러닝으로 사용자의 취향에 가까운 콘텐츠를 찾는 방법에 관심이 있습니다.</p>
+        </article>
+        <article class="card">
+          <h3>데이터 분석</h3>
+          <p>데이터를 근거로 객관적인 기준을 세우고 판단하는 일에 관심이 있습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>프로젝트</h2>
+      <div class="cards two">
+        <article class="card project">
+          <p class="kind">AI 에이전트</p>
+          <h3>대학생 팀플 관리 AI 에이전트</h3>
+          <p>대학생 팀 프로젝트의 진행을 관리하고 객관적인 평가지표를 제공하는 에이전트입니다.</p>
+          <ul>
+            <li>역할, 일정, 마감 관리</li>
+            <li>객관적 평가지표 제공</li>
+          </ul>
+        </article>
+        <article class="card project">
+          <p class="kind">머신러닝</p>
+          <h3>웹툰 추천 시스템</h3>
+          <p>머신러닝을 이용해 사용자의 취향과 비슷한 웹툰을 추천하는 시스템입니다.</p>
+          <ul>
+            <li>사용자 취향 반영</li>
+            <li>취향과 유사한 웹툰 추천</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint contact" id="contact">
+    <div class="wrap">
+      <h2>연락</h2>
+      <p>프로젝트에 대한 질문이나 의견은 GitHub로 남겨 주세요.</p>
+      <a class="btn main" href="https://github.com/suzerrro" target="_blank" rel="noopener">github.com/suzerrro</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 권수영</div></footer>
+
+</body>
+</html>
